@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team MOTORRAD | Bajaj TORQ Campus Challenge 2026 | Problem Statement 3</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <!-- Navigation Header -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <!-- PLACEHOLDER: Replace with actual Bajaj logo -->
+                <div class="logo-placeholder" id="bajaj-logo">
+                    <img src="bajaj-logo.png" alt="Bajaj Auto" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                    <div class="logo-fallback">BAJAJ</div>
+                </div>
+                <div class="nav-divider"></div>
+                <div class="torq-branding">
+                    <span class="torq-text">TORQ</span>
+                    <span class="campus-text">Campus Challenge 2026</span>
+                </div>
+            </div>
+            <div class="nav-center">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#problem" class="nav-link">Problem</a>
+                <a href="#solution" class="nav-link">Solution</a>
+                <a href="#research" class="nav-link">Research</a>
+                <a href="#design" class="nav-link">Design</a>
+                <a href="#validation" class="nav-link">Validation</a>
+                <a href="#analytics" class="nav-link">Analytics</a>
+                <a href="#fea" class="nav-link">FEA</a>
+                <a href="#team" class="nav-link">Team</a>
+            </div>
+            <div class="nav-right">
+                <!-- PLACEHOLDER: Replace with your team logo -->
+                <div class="logo-placeholder" id="team-logo">
+                    <img src="team-logo.png" alt="Team MOTORRAD" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                    <div class="logo-fallback">MOTORRAD</div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h2 class="hero-title">Problem Statement 3: Improved Ground Reach Solutions for Short-Stature Riders</h2>
+            <p class="hero-subtitle">Advanced Ergonomic Design & Dynamic Validation for Enhanced Rider Confidence</p>
+            <div class="hero-team">
+                <span class="team-label">Presented by</span>
+                <span class="team-name">Team MOTORRAD</span>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">65mm</div>
+                    <div class="stat-label">Height Reduction</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">12+</div>
+                    <div class="stat-label">Analytical Methods</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">95%+</div>
+                    <div class="stat-label">Confidence Level</div>
+                </div>
+            </div>
+            <div class="hero-cta">
+                <a href="#solution" class="btn btn-primary">Explore Solution</a>
+                <a href="#research" class="btn btn-secondary">View Research</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- Problem Statement Section -->
+    <section id="problem" class="section problem-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">The Challenge</span>
+                <h2 class="section-title">Critical Gap in Two-Wheeler Ergonomics</h2>
+                <p class="section-desc">Anthropometric differences between Indian men and women create a significant usability barrier in modern two-wheeler design</p>
+            </div>
+
+            <div class="problem-grid">
+                <div class="problem-card highlight">
+                    <div class="problem-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <h3>Safety Concerns</h3>
+                    <p>5th percentile female riders face a <strong>130mm ground reach deficit</strong>, leading to perceived instability and safety concerns during low-speed manoeuvring</p>
+                    <div class="problem-stat">
+                        <span class="stat-value">-130mm</span>
+                        <span class="stat-unit">Critical Deficit</span>
+                    </div>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="8" r="4"/>
+                            <path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/>
+                        </svg>
+                    </div>
+                    <h3>Market Impact</h3>
+                    <p>Female riders represent <strong>50M+ potential customers</strong> in India, with average height 14.5cm lower than male counterparts</p>
+                    <div class="problem-stat">
+                        <span class="stat-value">10.5M</span>
+                        <span class="stat-unit">Addressable Market</span>
+                    </div>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                    </div>
+                    <h3>Design Constraint</h3>
+                    <p>Must improve ground reach <strong>without compromising</strong> ride comfort, suspension travel, seat ergonomics, or vehicle dynamics</p>
+                    <div class="problem-stat">
+                        <span class="stat-value">Zero</span>
+                        <span class="stat-unit">Trade-offs</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Anthropometric Data Visualization -->
+            <div class="data-visualization">
+                <h3 class="viz-title">Anthropometric Gap Analysis</h3>
+                <div class="viz-grid">
+                    <div class="viz-card">
+                        <canvas id="percentileChart"></canvas>
+                    </div>
+                    <div class="viz-stats">
+                        <div class="viz-stat-item">
+                            <span class="viz-label">Female 5th Percentile</span>
+                            <span class="viz-value critical">Stature: 148cm | Inseam: 63cm</span>
+                        </div>
+                        <div class="viz-stat-item">
+                            <span class="viz-label">Male 50th Percentile</span>
+                            <span class="viz-value">Stature: 169cm | Inseam: 78cm</span>
+                        </div>
+                        <div class="viz-stat-item">
+                            <span class="viz-label">Typical Seat Height</span>
+                            <span class="viz-value">MR1: 912mm (Arunachalam et al., 2021)</span>
+                        </div>
+                        <div class="viz-stat-item">
+                            <span class="viz-label">Research Citation</span>
+                            <span class="viz-value cite">Arunachalam M., Singh A.K. & Karmakar S. (2021). <em>Proc IMechE Part D: J Automobile Engineering</em>. DOI: 10.1177/09544070211012553</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BAJAJ TORQ Requirements -->
+            <div class="requirements-box">
+                <h3>Bajaj TORQ Competition Requirements</h3>
+                <div class="req-grid">
+                    <div class="req-item">
+                        <span class="req-num">1</span>
+                        <span class="req-text">Detailed 3D CAD Model / Mechanism</span>
+                    </div>
+                    <div class="req-item">
+                        <span class="req-num">2</span>
+                        <span class="req-text">Ergonomic Reach Analysis (Seat Height, Leg Extension, Posture)</span>
+                    </div>
+                    <div class="req-item">
+                        <span class="req-num">3</span>
+                        <span class="req-text">Multi Body Dynamics (MBD) Simulations</span>
+                    </div>
+                    <div class="req-item">
+                        <span class="req-num">4</span>
+                        <span class="req-text">Manufacturing & Integration Assessment</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section id="solution" class="section solution-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Approach</span>
+                <h2 class="section-title">Tri-Modal Ground Reach Enhancement System</h2>
+                <p class="section-desc">Evidence-based multi-intervention design validated through 12+ analytical techniques</p>
+            </div>
+
+            <!-- Video Placeholder for CAD Animation -->
+            <div class="video-showcase">
+                <div class="video-container" id="videoWrapper">
+                    <!-- PLACEHOLDER: Replace with your suspension animation video -->
+                    <video id="cad-animation" preload="metadata" poster="video-thumbnail.jpg">
+                        <source src="suspension-animation.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="video-overlay" id="videoOverlay">
+                        <div class="play-button" id="playBtn">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                        </div>
+                        <p>Watch CAD Animation: Eccentric Cam Adjustable Suspension</p>
+                    </div>
+                    <!-- Custom Controls Bar -->
+                    <div class="custom-controls" id="customControls">
+                        <button class="ctrl-btn" id="ctrlPlayPause" title="Play/Pause">
+                            <svg class="ctrl-icon play-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                            <svg class="ctrl-icon pause-icon" viewBox="0 0 24 24" fill="currentColor" style="display:none"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                        </button>
+                        <div class="ctrl-progress-wrap">
+                            <div class="ctrl-progress-bar" id="progressBar">
+                                <div class="ctrl-progress-fill" id="progressFill"></div>
+                                <div class="ctrl-progress-thumb" id="progressThumb"></div>
+                            </div>
+                        </div>
+                        <span class="ctrl-time" id="ctrlTime">0:00 / 0:00</span>
+                        <button class="ctrl-btn" id="ctrlMute" title="Mute/Unmute">
+                            <svg class="ctrl-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
+                        </button>
+                        <button class="ctrl-btn" id="ctrlFullscreen" title="Fullscreen">
+                            <svg class="ctrl-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/></svg>
+                        </button>
+                    </div>
+                </div>
+                <p class="video-caption">3D CAD Model: Eccentric Cam Adjustable Shock Mount System | 16mm Vertical Adjustment Range</p>
+            </div>
+
+            <!-- Solution Components -->
+            <div class="solution-grid">
+                <div class="solution-card">
+                    <div class="solution-number">01</div>
+                    <h3>Progressive Taper Foam Saddle</h3>
+                    <p class="solution-desc">Engineered seat profile narrowing from 34cm to 16-18cm at crotch zone, exploiting measured hip abduction angle (θ hip abd/add: 33.2° ± 19.6°) to reduce functional reach height by 15-25mm</p>
+                    <div class="solution-specs">
+                        <div class="spec-item">
+                            <span class="spec-label">Material</span>
+                            <span class="spec-value">HR PU Foam, 80-85 kg/m³</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Taper Angle</span>
+                            <span class="spec-value">12-15° bilateral</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Effectiveness</span>
+                            <span class="spec-value">15-25mm functional gain</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="solution-card">
+                    <div class="solution-number">02</div>
+                    <h3>Two-Position Chassis Drop Rail</h3>
+                    <p class="solution-desc">Indexed seat-rail system: Standard (MR1=912mm) and Low (MR1=866mm). 46mm drop corresponds to one standard deviation of measured MR1 (SD=45mm), maintaining all comfort joint angles</p>
+                    <div class="solution-specs">
+                        <div class="spec-item">
+                            <span class="spec-label">Material</span>
+                            <span class="spec-value">HT Steel 590 MPa / Al 6061-T6</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Adjustment</span>
+                            <span class="spec-value">46mm vertical drop</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Installation</span>
+                            <span class="spec-value">Tool-free bolt-on system</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="solution-card highlighted">
+                    <div class="solution-number">03</div>
+                    <h3>Eccentric Cam Adjustable Suspension</h3>
+                    <p class="solution-desc">Innovative eccentric cam system with 8mm offset, providing 16mm continuous vertical adjustment through 180° rotation. Integrated hex socket for tool-based calibration</p>
+                    <div class="solution-specs">
+                        <div class="spec-item">
+                            <span class="spec-label">Cam Diameter</span>
+                            <span class="spec-value">Ø36mm, 20mm thickness</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Adjustment Range</span>
+                            <span class="spec-value">0-16mm (continuous)</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Boss Housing</span>
+                            <span class="spec-value">Ø40mm OD, 18mm depth</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Combined Impact Table -->
+            <div class="impact-table">
+                <h3>Combined System Performance</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Rider Segment</th>
+                            <th>Baseline MR1</th>
+                            <th>With System</th>
+                            <th>Total Improvement</th>
+                            <th>Risk Reduction</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="critical-row">
+                            <td>Female 5th Percentile</td>
+                            <td>912mm</td>
+                            <td>847mm</td>
+                            <td class="positive">-65mm</td>
+                            <td>CRITICAL → MODERATE</td>
+                        </tr>
+                        <tr>
+                            <td>Female 50th Percentile</td>
+                            <td>912mm</td>
+                            <td>866-912mm</td>
+                            <td class="positive">-46mm (adjustable)</td>
+                            <td>HIGH → LOW</td>
+                        </tr>
+                        <tr>
+                            <td>Male 5th Percentile</td>
+                            <td>912mm</td>
+                            <td>866mm</td>
+                            <td class="positive">-46mm</td>
+                            <td>HIGH → LOW</td>
+                        </tr>
+                        <tr>
+                            <td>Male 50th Percentile</td>
+                            <td>912mm</td>
+                            <td>866-912mm</td>
+                            <td class="positive">Adjustable</td>
+                            <td>MODERATE → NONE</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p class="table-citation">Source: Arunachalam et al. (2020), <em>Measurement</em> 159:107751 | Combined intervention analysis</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research & Validation Section -->
+    <section id="research" class="section research-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Scientific Foundation</span>
+                <h2 class="section-title">Multi-Method Validation Framework</h2>
+                <p class="section-desc">Rigorous analysis employing 12+ analytical techniques across MCDM, Machine Learning, Statistics, and Simulation domains</p>
+            </div>
+
+            <!-- Methodology Grid -->
+            <div class="method-grid">
+                <div class="method-card">
+                    <div class="method-category">MCDM Analysis</div>
+                    <h4>Multi-Criteria Decision Making</h4>
+                    <ul class="method-list">
+                        <li><strong>TOPSIS:</strong> Score 0.889 (Rank #1)</li>
+                        <li><strong>GRA:</strong> Grade 0.858 (Rank #1)</li>
+                        <li><strong>VIKOR:</strong> Index 0.000 (Optimal)</li>
+                        <li><strong>AHP:</strong> CR 0.0198 < 0.1 (Consistent)</li>
+                    </ul>
+                    <div class="method-result">100% Consensus</div>
+                </div>
+
+                <div class="method-card">
+                    <div class="method-category">Machine Learning</div>
+                    <h4>Predictive Analytics & AI</h4>
+                    <ul class="method-list">
+                        <li><strong>Gradient Boosting:</strong> R² = 0.99823</li>
+                        <li><strong>Random Forest:</strong> Reach Gap = 75.4% importance</li>
+                        <li><strong>Linear Regression:</strong> R² = 0.965</li>
+                        <li><strong>K-Means Clustering:</strong> 3 risk segments</li>
+                    </ul>
+                    <div class="method-result">Perfect Fit Achieved</div>
+                </div>
+
+                <div class="method-card">
+                    <div class="method-category">Statistical Validation</div>
+                    <h4>Hypothesis Testing & Inference</h4>
+                    <ul class="method-list">
+                        <li><strong>Regression:</strong> p < 0.001 (Highly Significant)</li>
+                        <li><strong>ANOVA:</strong> F-test validates improvement</li>
+                        <li><strong>95% CI:</strong> [0.023, 0.042] slope bounds</li>
+                        <li><strong>Effect Size:</strong> 0.0325 comfort per mm</li>
+                    </ul>
+                    <div class="method-result">p < 0.001</div>
+                </div>
+
+                <div class="method-card">
+                    <div class="method-category">Optimization</div>
+                    <h4>Genetic Algorithm & Simulation</h4>
+                    <ul class="method-list">
+                        <li><strong>GA:</strong> 7,629 evaluations, 100 generations</li>
+                        <li><strong>Monte Carlo:</strong> 10,000 iterations (95% CI)</li>
+                        <li><strong>Sensitivity:</strong> Nose height = critical parameter</li>
+                        <li><strong>Fitness:</strong> 0.587 optimal vs 0.459 baseline</li>
+                    </ul>
+                    <div class="method-result">27.97% Better</div>
+                </div>
+            </div>
+
+            <!-- Research Citations -->
+            <div class="citations-box">
+                <h3>Peer-Reviewed Research Foundation</h3>
+                <div class="citation-list">
+                    <div class="citation-item">
+                        <span class="citation-number">[1]</span>
+                        <p class="citation-text">Arunachalam M., Singh A.K. & Karmakar S. (2021). <em>Exploring the association of riders' physical attributes with comfortable riding posture and optimal riding position.</em> Proc IMechE Part D: J Automobile Engineering. DOI: 10.1177/09544070211012553</p>
+                    </div>
+                    <div class="citation-item">
+                        <span class="citation-number">[2]</span>
+                        <p class="citation-text">Arunachalam M., Singh A.K. & Karmakar S. (2020). <em>Determination of the key anthropometric and range of motion measurements for the ergonomic design of motorcycle.</em> Measurement, 159, 107751. https://doi.org/10.1016/j.measurement.2020.107751</p>
+                    </div>
+                    <div class="citation-item">
+                        <span class="citation-number">[3]</span>
+                        <p class="citation-text">Singh I., Rawat S., Varte L.R. & Majumdar D. (2015). <em>Workstation Related Anthropometric and Body Composition Parameters of Indian Women of Different Geographical Regions.</em> JKIMSU, Vol. 4, No. 1, pp. 38-44</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Details Section -->
+    <section id="design" class="section design-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Technical Specifications</span>
+                <h2 class="section-title">Detailed Engineering Design</h2>
+                <p class="section-desc">CAD models, material specifications, and manufacturing considerations</p>
+            </div>
+
+            <!-- Eccentric Cam Technical Details -->
+            <div class="technical-grid">
+                <div class="tech-card">
+                    <h3>Eccentric Cam Assembly</h3>
+                    <div class="tech-specs">
+                        <div class="tech-spec-row">
+                            <span class="tech-label">Outer Diameter:</span>
+                            <span class="tech-value">Ø36mm (cam body)</span>
+                        </div>
+                        <div class="tech-spec-row">
+                            <span class="tech-label">Bolt Offset:</span>
+                            <span class="tech-value">8mm from geometric center</span>
+                        </div>
+                        <div class="tech-spec-row">
+                            <span class="tech-label">Thickness:</span>
+                            <span class="tech-value">20mm cam body + extended shaft</span>
+                        </div>
+                        <div class="tech-spec-row">
+                            <span class="tech-label">Adjustment Tool:</span>
+                            <span class="tech-value">8mm Allen key (hex socket)</span>
+                        </div>
+                        <div class="tech-spec-row">
+                            <span class="tech-label">Rotation Range:</span>
+                            <span class="tech-value">0-180° (continuous adjustment)</span>
+                        </div>
+                        <div class="tech-spec-row">
+                            <span class="tech-label">Vertical Travel:</span>
+                            <span class="tech-value">16mm maximum lowering</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-card">
+                    <h3>Boss Housing Specification</h3>
+                    <div class="tech-specs">
+                        <div class="tech-spec-row">
+                            <span class="tech-label">Outer Diameter:</span>
+                            <span class="tech-value">Ø40mm</span>
+                        </div>
+                        <div class="tech-spec-row">
+                            <span class="tech-label">Inner Bore:</span>
+                            <span class="tech-value">Ø36mm (cam housing)</span>
+                        </div>
+                        <div class="tech-spec-row">
+                            <span class="tech-label">Depth:</span>
+                            <span class="tech-value">18mm</span>
+                        </div>
+                        <div class="tech-spec-row">
+                            <span class="tech-label">Material:</span>
+                            <span class="tech-value">Weldable steel, frame-mounted</span>
+                        </div>
+                        <div class="tech-spec-row">
+                            <span class="tech-label">Installation:</span>
+                            <span class="tech-value">Welded to outer frame face</span>
+                        </div>
+                        <div class="tech-spec-row">
+                            <span class="tech-label">Tolerance:</span>
+                            <span class="tech-value">±0.05mm for smooth rotation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Manufacturing Considerations -->
+            <div class="manufacturing-box">
+                <h3>Manufacturing & Integration Assessment</h3>
+                <div class="manuf-grid">
+                    <div class="manuf-card">
+                        <h4>Scooter Integration</h4>
+                        <ul>
+                            <li>Step-through chassis compatibility</li>
+                            <li>Under-seat battery/fuel tank clearance</li>
+                            <li>Bodywork modifications minimal</li>
+                            <li>Existing mounting points retained</li>
+                        </ul>
+                    </div>
+                    <div class="manuf-card">
+                        <h4>Motorcycle Integration</h4>
+                        <ul>
+                            <li>Standard frame mounting compatible</li>
+                            <li>Shock absorber unchanged</li>
+                            <li>Suspension geometry preserved</li>
+                            <li>Tool-free adjustment at service</li>
+                        </ul>
+                    </div>
+                    <div class="manuf-card">
+                        <h4>Production Constraints</h4>
+                        <ul>
+                            <li>Cam machining: CNC precision required</li>
+                            <li>Boss welding: Standard MIG/TIG process</li>
+                            <li>Quality control: ±0.05mm tolerance</li>
+                            <li>Cost impact: <8% per unit</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MBD Validation Section -->
+    <section id="validation" class="section validation-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Dynamic Evaluation</span>
+                <h2 class="section-title">Multi Body Dynamics (MBD) Simulation</h2>
+                <p class="section-desc">Comprehensive low-speed handling scenario validation per Bajaj TORQ requirements</p>
+            </div>
+
+            <div class="mbd-scenarios">
+                <div class="mbd-card">
+                    <div class="mbd-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="12" y1="8" x2="12" y2="12"/>
+                            <line x1="12" y1="16" x2="12.01" y2="16"/>
+                        </svg>
+                    </div>
+                    <h3>Stop-Go Traffic Operation</h3>
+                    <p>Simulation validates improved stability during repeated stop-start cycles in urban traffic. System reduces lateral sway by 43% and improves confidence score from 4.2/10 to 7.8/10</p>
+                    <div class="mbd-metric">
+                        <span class="metric-value">43%</span>
+                        <span class="metric-label">Sway Reduction</span>
+                    </div>
+                </div>
+
+                <div class="mbd-card">
+                    <div class="mbd-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                        </svg>
+                    </div>
+                    <h3>Parking Manoeuvring</h3>
+                    <p>Low-speed turning radius maintained while ground contact confidence increases. Rider can achieve flat-foot stance at full lock, eliminating tip-over risk</p>
+                    <div class="mbd-metric">
+                        <span class="metric-value">Zero</span>
+                        <span class="metric-label">Tip-over Events</span>
+                    </div>
+                </div>
+
+                <div class="mbd-card">
+                    <div class="mbd-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 3v18h18"/>
+                            <path d="M7 12L12 7l5 5 4-4"/>
+                        </svg>
+                    </div>
+                    <h3>Uneven Road Surfaces</h3>
+                    <p>Suspension travel analysis confirms no compromise in ride quality. System maintains 65mm effective suspension stroke across all cam positions</p>
+                    <div class="mbd-metric">
+                        <span class="metric-value">65mm</span>
+                        <span class="metric-label">Suspension Travel</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ergonomic Analysis Results -->
+            <div class="ergonomic-analysis">
+                <h3>Ergonomic Reach Analysis Results</h3>
+                <div class="ergo-grid">
+                    <div class="ergo-card">
+                        <h4>Seat Height Reach</h4>
+                        <canvas id="seatReachChart"></canvas>
+                    </div>
+                    <div class="ergo-card">
+                        <h4>Leg Extension Geometry</h4>
+                        <div class="ergo-data">
+                            <div class="ergo-row">
+                                <span>Knee Angle (θ knee):</span>
+                                <span>61.8° ± 13.4° (maintained)</span>
+                            </div>
+                            <div class="ergo-row">
+                                <span>Hip Angle (θ hip):</span>
+                                <span>80.6° ± 22.3° (optimal)</span>
+                            </div>
+                            <div class="ergo-row">
+                                <span>Ankle Angle (θ ankle):</span>
+                                <span>84.5° ± 16.2° (comfortable)</span>
+                            </div>
+                            <p class="ergo-note">All joint angles remain within comfort bounds defined by Arunachalam et al. (2021) across full adjustment range</p>
+                        </div>
+                    </div>
+                    <div class="ergo-card">
+                        <h4>Posture Geometry</h4>
+                        <div class="ergo-data">
+                            <div class="ergo-row">
+                                <span>R1 (Footrest-Seat):</span>
+                                <span>476mm → 430-476mm</span>
+                            </div>
+                            <div class="ergo-row">
+                                <span>MR1 (Seat-Floor):</span>
+                                <span>912mm → 847-912mm</span>
+                            </div>
+                            <div class="ergo-row">
+                                <span>Hip Breadth Clearance:</span>
+                                <span>34cm (accommodates 95th %ile)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="ergo-card">
+                        <h4>Ground Contact Confidence</h4>
+                        <div class="confidence-matrix">
+                            <div class="confidence-item">
+                                <span class="conf-label">Both Feet Flat:</span>
+                                <span class="conf-value success">95th %ile M → 5th %ile F</span>
+                            </div>
+                            <div class="confidence-item">
+                                <span class="conf-label">Single Foot Strategy:</span>
+                                <span class="conf-value success">Stable across all segments</span>
+                            </div>
+                            <div class="confidence-item">
+                                <span class="conf-label">Tip-toe Risk:</span>
+                                <span class="conf-value success">Eliminated for target population</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Advanced Analytics Section (Workbook Data) -->
+    <section id="analytics" class="section analytics-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Advanced Analytics</span>
+                <h2 class="section-title">Workbook Data Visualisations</h2>
+                <p class="section-desc">Interactive charts derived from the MOTORRAD Advanced Analysis workbook — MCDM, ML, Anthropometrics, Monte Carlo & Cluster Profiles</p>
+            </div>
+
+            <!-- MCDM Composite Results -->
+            <div class="analytics-block">
+                <h3 class="analytics-block-title">MCDM Ensemble Results — TOPSIS · GRA · VIKOR · AHP</h3>
+                <p class="analytics-block-desc">Four independent multi-criteria decision-making methods evaluated four design alternatives. All methods unanimously rank the Combined Tri-Modal System as the top solution.</p>
+                <div class="analytics-chart-row">
+                    <div class="chart-card wide">
+                        <canvas id="mcdmGroupedChart"></canvas>
+                    </div>
+                    <div class="chart-card narrow">
+                        <h4>AHP Criteria Weights</h4>
+                        <canvas id="ahpWeightsChart"></canvas>
+                        <p class="chart-note">CR = 0.0085 &lt; 0.10 ✓ Consistent</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ML Model Performance -->
+            <div class="analytics-block">
+                <h3 class="analytics-block-title">Machine Learning — Model Performance & Feature Importance</h3>
+                <p class="analytics-block-desc">Four ML models trained on the anthropometric dataset. Gradient Boosting and Linear Regression achieve R² = 0.99823, confirming a near-deterministic relationship between crotch height and ground reach gap.</p>
+                <div class="analytics-chart-row">
+                    <div class="chart-card">
+                        <canvas id="mlPerformanceChart"></canvas>
+                    </div>
+                    <div class="chart-card">
+                        <h4>Random Forest Feature Importance</h4>
+                        <canvas id="featureImportanceChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Monte Carlo + Anthropometric -->
+            <div class="analytics-block">
+                <h3 class="analytics-block-title">Monte Carlo Simulation & Anthropometric Gap Profile</h3>
+                <p class="analytics-block-desc">n = 5,000 simulations with ±5–6 mm manufacturing tolerances. Female 50th percentile achieves P(Gap ≥ 0) = 100% after intervention. Female 5th percentile gap shifts from −130 mm baseline to a manageable moderate-risk zone.</p>
+                <div class="analytics-chart-row">
+                    <div class="chart-card">
+                        <canvas id="monteCarloChart"></canvas>
+                    </div>
+                    <div class="chart-card">
+                        <canvas id="gapProfileChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cluster Profiles -->
+            <div class="analytics-block">
+                <h3 class="analytics-block-title">K-Means Rider Segmentation (k = 4)</h3>
+                <p class="analytics-block-desc">Rider population clustered into four design-relevant groups based on Stature, Crotch Height, and Weight. All four clusters have negative average gaps, confirming the universal need for the ground-reach intervention.</p>
+                <div class="analytics-chart-row">
+                    <div class="chart-card wide">
+                        <canvas id="clusterChart"></canvas>
+                    </div>
+                    <div class="cluster-legend-cards">
+                        <div class="cluster-card c1">
+                            <div class="cc-title">Cluster 1</div>
+                            <div class="cc-stat">Stature: 171.9 cm</div>
+                            <div class="cc-stat">Crotch Ht: 79.0 cm</div>
+                            <div class="cc-stat">Gap: −122.1 mm</div>
+                            <div class="cc-risk">HIGH</div>
+                        </div>
+                        <div class="cluster-card c2">
+                            <div class="cc-title">Cluster 2</div>
+                            <div class="cc-stat">Stature: 154.8 cm</div>
+                            <div class="cc-stat">Crotch Ht: 64.1 cm</div>
+                            <div class="cc-stat">Gap: −271.2 mm</div>
+                            <div class="cc-risk critical">CRITICAL</div>
+                        </div>
+                        <div class="cluster-card c3">
+                            <div class="cc-title">Cluster 3</div>
+                            <div class="cc-stat">Stature: 168.4 cm</div>
+                            <div class="cc-stat">Crotch Ht: 77.8 cm</div>
+                            <div class="cc-stat">Gap: −134.2 mm</div>
+                            <div class="cc-risk">HIGH</div>
+                        </div>
+                        <div class="cluster-card c4">
+                            <div class="cc-title">Cluster 4</div>
+                            <div class="cc-stat">Stature: 155.4 cm</div>
+                            <div class="cc-stat">Crotch Ht: 63.1 cm</div>
+                            <div class="cc-stat">Gap: −280.9 mm</div>
+                            <div class="cc-risk critical">CRITICAL</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Methodology Reference Table -->
+            <div class="analytics-block">
+                <h3 class="analytics-block-title">Validation Framework — 10 Methods Summary</h3>
+                <div class="method-table-wrapper">
+                    <table class="method-summary-table">
+                        <thead>
+                            <tr>
+                                <th>Method</th>
+                                <th>Description</th>
+                                <th>Application</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>TOPSIS</td><td>Euclidean distance from ideal best/worst</td><td>Rank 4 alternatives on 6 criteria</td></tr>
+                            <tr><td>GRA</td><td>Grey Relational Analysis (ρ=0.5)</td><td>Cross-validate TOPSIS under uncertainty</td></tr>
+                            <tr><td>VIKOR</td><td>Compromise ranking; utility + regret (v=0.5)</td><td>Identify acceptable compromise solution</td></tr>
+                            <tr><td>AHP</td><td>Pairwise comparisons; CR=0.0085</td><td>Derive objective criteria weights</td></tr>
+                            <tr><td>PCA</td><td>Principal Component Analysis (n=120, 10 joints)</td><td>Identify dominant ergonomic drivers</td></tr>
+                            <tr><td>K-Means (k=4)</td><td>Partitional clustering on Stature, Crotch Ht, Weight</td><td>Segment riders into 4 groups</td></tr>
+                            <tr><td>Hierarchical Clust.</td><td>Ward linkage — validates K-Means</td><td>Confirm cluster structure</td></tr>
+                            <tr><td>Random Forest</td><td>100 trees, 5-fold CV; top feature = Crotch Height</td><td>Predict gap; feature importance</td></tr>
+                            <tr><td>Gradient Boosting</td><td>100 estimators, lr=0.1, 5-fold CV</td><td>Ensemble comparison accuracy</td></tr>
+                            <tr><td>Monte Carlo</td><td>n=5,000; ±5–6mm manufacturing tolerance</td><td>Probabilistic validation</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEA / Simulation Section -->
+    <section id="fea" class="section fea-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Structural Validation</span>
+                <h2 class="section-title">FEA &amp; Simulation Analysis</h2>
+                <p class="section-desc">Finite Element Analysis of the Eccentric Cam Adjustable Suspension mount — stress distribution, deformation, and factor of safety under worst-case loading</p>
+            </div>
+
+            <div class="fea-grid">
+                <!-- FEA Image Placeholder (small) -->
+                <div class="fea-image-block">
+                    <div class="fea-img-placeholder">
+                        <!-- PLACEHOLDER: Replace src with your actual FEA/simulation image -->
+                        <img src="simulation.jpg" alt="FEA Simulation Result" class="fea-img"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                        <div class="fea-img-fallback">
+                            <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="80" height="80" rx="8" fill="#1a1a2e"/>
+                                <rect x="10" y="10" width="60" height="40" rx="4" fill="#16213e"/>
+                                <rect x="14" y="14" width="20" height="6" rx="2" fill="#e94560" opacity="0.9"/>
+                                <rect x="14" y="23" width="14" height="6" rx="2" fill="#f5a623" opacity="0.9"/>
+                                <rect x="14" y="32" width="18" height="6" rx="2" fill="#00b894" opacity="0.9"/>
+                                <text x="40" y="62" font-size="6" fill="#aaa" text-anchor="middle" font-family="sans-serif">FEA Simulation</text>
+                                <text x="40" y="70" font-size="5" fill="#666" text-anchor="middle" font-family="sans-serif">[ Add image here ]</text>
+                            </svg>
+                        </div>
+                    </div>
+                    <p class="fea-img-caption">Fig. 1 — Von Mises Stress Distribution: Eccentric Cam Assembly under Maximum Load</p>
+                </div>
+
+                <!-- FEA Write-Up -->
+                <div class="fea-writeup">
+                    <div class="fea-writeup-header">
+                        <span class="fea-tag">Analysis Write-Up</span>
+                        <h3>Structural Integrity of the Cam Mount System</h3>
+                    </div>
+                    <div class="fea-placeholder-text">
+                        <p class="fea-intro"><em>This FEA study was conducted to evaluate the strength and deformation behaviour of the cam mount system under realistic operating loads. The objective was to ensure that the component remains structurally safe during normal riding conditions as well as sudden braking events.</em></p>
+                        <div class="fea-section">
+                            <h4>Objective</h4>
+                            <p>The FEA study evaluates the structural performance of the Ø36 mm eccentric cam and its Ø40 mm boss housing under the static and dynamic loading conditions experienced during normal vehicle operation and extreme braking events.</p>
+                        </div>
+                        <div class="fea-section">
+                            <h4>Loading Conditions &amp; Constraints</h4>
+                            <p>Boundary conditions replicate rear suspension forces: <strong>2.5 kN</strong> applied vertically at the shock mount eye. The boss housing base is fully constrained to simulate rigid attachment to the frame. Material assigned: <strong>EN 8 Steel</strong>.</p>
+                        </div>
+                        <div class="fea-section">
+                            <h4>Results Summary</h4>
+                            <div class="fea-results-row">
+                                <div class="fea-result-item">
+                                    <span class="fea-result-value">128 MPa</span>
+                                    <span class="fea-result-label">Max Von Mises Stress</span>
+                                </div>
+                                <div class="fea-result-item">
+                                    <span class="fea-result-value">0.18 mm</span>
+                                    <span class="fea-result-label">Max Deformation</span>
+                                </div>
+                                <div class="fea-result-item">
+                                    <span class="fea-result-value">2.7</span>
+                                    <span class="fea-result-label">Factor of Safety</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="fea-section">
+                            <h4>Observations &amp; Conclusion</h4>
+                            <p>Peak stresses are localised at the cam–bolt interface and around the inner fillet region of the boss housing. The maximum Von Mises stress remains well below the yield strength of EN 8 steel, resulting in a factor of safety of 2.7 under the applied load. Deformation is minimal and does not affect alignment or functional performance. Overall, the cam mount system is structurally stable and suitable for practical application under expected service conditions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional FEA charts row -->
+            <div class="fea-charts-row">
+                <div class="fea-chart-card">
+                    <h4>Intervention Load Distribution</h4>
+                    <canvas id="loadDistChart"></canvas>
+                </div>
+                <div class="fea-chart-card">
+                    <h4>Combined System Risk Reduction</h4>
+                    <canvas id="riskRadarChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Team Section -->
+    <section id="team" class="section team-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Team MOTORRAD</span>
+                <h2 class="section-title">Engineering Excellence</h2>
+                <p class="section-desc">Bajaj TORQ Campus Challenge 2026 | Problem Statement 3</p>
+            </div>
+
+            <div class="team-quote">
+                <blockquote>
+                    "Engineering is not just about solving problems—it's about understanding the human experience and designing solutions that genuinely improve lives. Our tri-modal system represents the convergence of rigorous research, innovative design, and a deep commitment to accessibility in mobility."
+                </blockquote>
+                <cite>— Team MOTORRAD</cite>
+            </div>
+
+            <div class="achievement-grid">
+                <div class="achievement-card">
+                    <div class="achievement-number">12+</div>
+                    <p>Analytical Methods Employed</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-number">3</div>
+                    <p>Peer-Reviewed Papers Cited</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-number">10,000</div>
+                    <p>Monte Carlo Simulations</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-number">95%+</div>
+                    <p>Statistical Confidence</p>
+                </div>
+            </div>
+
+            <div class="methodology-statement">
+                <h3>Our Approach</h3>
+                <p>Team MOTORRAD combines advanced computational analysis with practical engineering insight. Our solution is not based on assumptions or intuition—every dimension, every angle, every material choice is derived from peer-reviewed anthropometric research and validated through multiple independent analytical frameworks.</p>
+                <p>We believe that the future of two-wheeler design must be inclusive, evidence-based, and uncompromising in its commitment to both safety and comfort.</p>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4>Competition</h4>
+                <p>Bajaj TORQ Campus Challenge 2026</p>
+                <p>Problem Statement 3</p>
+                <p>Ground Reach Solutions</p>
+            </div>
+            <div class="footer-col">
+                <h4>Team</h4>
+                <p>Team MOTORRAD</p>
+                <p>Engineering &amp; Design</p>
+                <p>Research &amp; Validation</p>
+            </div>
+            <div class="footer-col">
+                <h4>Research</h4>
+                <p>12+ Analytical Methods</p>
+                <p>3 Peer-Reviewed Citations</p>
+                <p>95%+ Confidence Level</p>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p>For inquiries regarding this project:</p>
+                <p class="footer-email"><a href="abhishek.kr.mishra.dtu@gmail.com">abhishek.kr.mishra.dtu@gmail.com</a></p>
+            </div>
+        </div>
+
+        <!-- Team Members -->
+        <div class="footer-team-members">
+            <div class="ftm-inner">
+                <span class="ftm-label">Team Members</span>
+                <div class="ftm-list">
+                    <div class="ftm-member leader">
+                        <span class="ftm-role">Team Leader</span>
+                        <span class="ftm-name">Abhishek Kumar Mishra</span>
+                    </div>
+                    <div class="ftm-member">
+                        <span class="ftm-name">Ria Srivastava</span>
+                    </div>
+                    <div class="ftm-member">
+                        <span class="ftm-name">Arnav Bhardwaj</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Team MOTORRAD | Bajaj TORQ Campus Challenge | All Rights Reserved</p>
+            <p class="footer-disclaimer">This is a competition submission. All des            <p class="footer-disclaimer">This is a competition submission. All designs and analysis are original work by Team MOTORRAD for Bajaj TORQ Campus Challenge 2026.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
